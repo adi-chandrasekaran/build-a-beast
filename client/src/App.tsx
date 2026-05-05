@@ -1,3 +1,4 @@
+/// <reference types="vite/client" />
 import { useEffect, useRef, useState } from "react";
 import { io } from "socket.io-client";
 import Leaderboard from "./components/Leaderboard";
